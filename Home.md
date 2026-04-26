@@ -1,7 +1,7 @@
 Welcome to the SupportURL wiki!
 # サポートURL
 
-### 問合せ先：info@geohexas.com
+### 問合せ先### ：info@geohexas.com
 
 ### アプリ名：リングリバーシ
 
