@@ -1,10 +1,6 @@
 # NCキューブサポート
 
-### アプリ名：NCキューブ
-
-# NCキューブ サポート
-
-問合せ先：[info@geohexas.com](mailto:info@geohexas.com)
+### 問合せ先：[info@geohexas.com](mailto:info@geohexas.com)
 
 アプリ名：NCキューブ（NC Cube）
 
@@ -26,3 +22,6 @@ A：日時、制限時間、結果、クリアタイムが端末内に最新100�
 
 Q：個人情報を収集することはありますか？
 A：本アプリは個人情報を収集しません。
+
+Q：アプリ内課金はありますか？
+A：ありません。
