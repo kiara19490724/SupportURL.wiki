@@ -19,4 +19,5 @@
 Ｑ：アプリ内課金はありますか？　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　Ａ：ありません。
 
 Ｑ：連絡先を教えてください。
+
 Ａ：[info@geohexas.com](mailto:info@geohexas.com) です。
