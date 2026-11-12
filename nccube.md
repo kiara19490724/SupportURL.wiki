@@ -1,6 +1,6 @@
 # NCキューブサポート
 
-### 問合せ先：[info@geohexas.com](mailto:info@geohexas.com)
+### ### 問合せ先：[info@geohexas.com](mailto:info@geohexas.com)
 
 ## アプリ名：NCキューブ（NC Cube）
 
